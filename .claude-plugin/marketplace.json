@@ -1,0 +1,22 @@
+{
+  "name": "dogan-agentic-skills",
+  "owner": {
+    "name": "Dogan Ogut",
+    "email": "doganogut06@gmail.com"
+  },
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Dogan's personal collection of agentic-coding skills for Claude Code and compatible agents."
+  },
+  "plugins": [
+    {
+      "name": "dogan-skills",
+      "description": "Portable workflow skills for agentic coding: commit style, plan tracking, and more.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/commit-style"
+      ]
+    }
+  ]
+}
